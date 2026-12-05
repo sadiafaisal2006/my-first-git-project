@@ -1,9 +1,9 @@
 # Hello, I am Sadia Faisal
 
-I am a Software Engineering student.
+I am a BSSE student at Karachi University.
 
-I am learning Git and GitHub.
+I am learning Git and GitHub to improve my software development skills.
 
-I have basic knowledge of Java and Python.
+This is my first Git and GitHub project.
 
-My goal is to improve my programming and software development skills.
+I am excited to learn version control and collaborate on software projects.
